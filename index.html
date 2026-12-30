@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 Happy Birthday Tanu 🎉</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- SCENE 1 - GRAND ENVELOPE OPENING -->
+    <section id="scene1" class="scene active">
+        <div class="scene1-bg"></div>
+        <div class="envelope-container">
+            <p class="envelope-top-text">💌 Little Surprise For You</p>
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap" id="envelopeFlap"></div>
+                <div class="envelope-body">
+                    <div class="envelope-letter" id="envelopeLetter">
+                        <p class="letter-text">Dear Tanu,<br><br>You are about to experience something beautiful... 🌟</p>
+                    </div>
+                </div>
+                <div class="envelope-shine"></div>
+            </div>
+            <button class="tap-btn" id="openEnvelope">✨ Tap To Open ✨</button>
+        </div>
+        <div class="floating-emojis-scene1">
+            <span>💌</span><span>✨</span><span>💫</span><span>⭐</span>
+        </div>
+    </section>
+
+    <!-- SCENE 2 - HAPPY BIRTHDAY -->
+    <section id="scene2" class="scene">
+        <div class="balloons-container" id="balloonsContainer"></div>
+        <div class="sparkles-bg" id="sparklesBg2"></div>
+        <div class="scene2-content">
+            <h1 class="birthday-title">🎂 Happy Birthday Tanu 🎂</h1>
+            <p class="birthday-quote">
+                "May your smile never fade,<br>
+                May success follow you everywhere,<br>
+                May your upcoming career shine brighter than ever,<br>
+                Wishing you happiness, peace and endless blessings."
+            </p>
+            <p class="tap-balloon-text">🎈 Click Any Balloon 🎈</p>
+        </div>
+    </section>
+
+    <!-- SCENE 3 - GRAND BIRTHDAY CAKE -->
+    <section id="scene3" class="scene">
+        <div class="scene3-effects">
+            <div class="bokeh-lights"></div>
+        </div>
+        <div class="cake-container">
+            <div class="birthday-cake" id="birthdayCake">
+                <div class="cake-shadow"></div>
+                <div class="cake-plate"></div>
+                <div class="cake-body">
+                    <div class="layer layer-1"></div>
+                    <div class="layer layer-2"></div>
+                    <div class="layer layer-3">
+                        <div class="candle" id="birthdayCandle">
+                            <span class="wick"></span>
+                            <span class="flame"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="cake-subtitle">✨ Tap the candle to make a wish ✨</p>
+            <p class="make-wish-text" id="makeWishText">Make a wish ❤️</p>
+            <button class="next-btn" id="nextFromCake" style="display:none;">✨ Next For Our Memory ✨</button>
+        </div>
+    </section>
+
+    <!-- SCENE 4 - MEMORY GALLERY -->
+    <section id="scene4" class="scene">
+        <div class="floating-hearts-bg" id="floatingHearts4"></div>
+        <h2 class="gallery-title">📸 Our Memories</h2>
+        <div class="memory-grid" id="memoryGrid">        </div>
+        <div class="memory-actions">
+            <button class="reveal-all-btn" id="revealAllBtn">🔓 Reveal All</button>
+        </div>
+        <button class="next-btn" id="nextFromMemory">💖 Next: A Little Letter 💖</button>
+    </section>
+
+    <!-- SCENE 5 - LOVE JOURNEY TIMELINE -->
+    <section id="scene5" class="scene">
+        <div class="floating-hearts-bg" id="floatingHearts5"></div>
+        <h2 class="timeline-title">💖 A Bond Like No Other</h2>
+        <div class="timeline" id="timeline">
+            <div class="timeline-line" id="timelineLine"></div>
+            <div class="timeline-item left"><div class="timeline-card"><span class="timeline-month">🌸 Since Day One</span><p class="timeline-event">From childhood chaos to today's adventures, life has always been more fun with you in it. 💕</p></div></div>
+            <div class="timeline-item right"><div class="timeline-card"><span class="timeline-month">😂 Our Everyday</span><p class="timeline-event">The silly fights, endless teasing, and laughing at things nobody else understands — classic us!</p></div></div>
+            <div class="timeline-item left"><div class="timeline-card"><span class="timeline-month">🤫 Our Secrets</span><p class="timeline-event">Thank you for being my partner in mischief and the keeper of so many little secrets.</p></div></div>
+            <div class="timeline-item right"><div class="timeline-card"><span class="timeline-month">🫶 Always</span><p class="timeline-event">Even when we annoy each other, I hope you always know that I have your back.</p></div></div>
+            <div class="timeline-item left"><div class="timeline-card"><span class="timeline-month">🌟 Today</span><p class="timeline-event">Today is all about celebrating you — your kindness, strength, laughter, and everything that makes you Tanu.</p></div></div>
+            <div class="timeline-item right"><div class="timeline-card"><span class="timeline-month">🎂 Every Year</span><p class="timeline-event">May every year bring you new adventures, beautiful memories, big wins, and countless reasons to smile.</p></div></div>
+        </div>
+        <button class="next-btn" id="nextFromTimeline">💌 Read Your Birthday Letter</button>
+    </section>
+
+    <!-- SCENE 6 - LOVE LETTER -->
+    <section id="scene6" class="scene">
+        <div class="stars-bg" id="starsBg6"></div>
+        <div class="letter-container">
+            <div class="letter" id="loveLetter">
+                <div class="letter-seal">💌</div>
+                <span class="letter-decor ld-tl">❀</span>
+                <span class="letter-decor ld-tr">❤</span>
+                <span class="letter-decor ld-bl">✿</span>
+                <span class="letter-decor ld-br">❀</span>
+                <span class="letter-decor ld-ml">❤</span>
+                <span class="letter-decor ld-mr">✿</span>
+                <div class="letter-content" id="letterContent"></div>
+            </div>
+        </div>
+        <button class="skip-btn" id="skipTypewriter">Skip ✨</button>
+        <button class="next-btn" id="nextFromQuotes" style="display:none;">Continue ✨</button>
+    </section>
+
+    <!-- SCENE 7 - CHOOSE YOUR MOOD -->
+    <section id="scene7" class="scene">
+        <h2 class="mood-title">😊 Choose Your Mood</h2>
+        <p class="music-dedication">Pick how you feel, Tanu — I will play a song to match your mood. 🎶</p>
+        <div class="mood-grid" id="moodGrid">
+            <div class="mood-card" data-mood="love">
+                <span class="mood-emoji">😍</span>
+                <p>Love</p>
+            </div>
+            <div class="mood-card" data-mood="happy">
+                <span class="mood-emoji">😊</span>
+                <p>Happy</p>
+            </div>
+            <div class="mood-card" data-mood="loved">
+                <span class="mood-emoji">🥰</span>
+                <p>Loved</p>
+            </div>
+            <div class="mood-card" data-mood="hug">
+                <span class="mood-emoji">🤗</span>
+                <p>Hug Needed</p>
+            </div>
+            <div class="mood-card" data-mood="cool">
+                <span class="mood-emoji">😎</span>
+                <p>Cool</p>
+            </div>
+            <div class="mood-card" data-mood="emotional">
+                <span class="mood-emoji">😭</span>
+                <p>Emotional</p>
+            </div>
+        </div>
+        <div class="mood-message" id="moodMessage"></div>
+        <button class="next-btn" id="nextFromMood" style="display:none;">🎵 Enter &amp; Play My Mood Song 🎵</button>
+    </section>
+
+    <!-- SCENE 8 - MUSIC DEDICATION -->
+    <section id="scene8" class="scene">
+        <h2 class="music-title">🎵 Songs for My Favourite Sister 🎵</h2>
+        <div class="music-player" id="musicPlayer">
+            <div class="now-playing" id="nowPlaying">Select a song to play</div>
+            <div class="sound-waves" id="soundWaves">
+                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+                <div class="wave-bar"></div><div class="wave-bar"></div>
+            </div>
+            <div class="song-list" id="songList"></div>
+            
+            <div class="music-controls">
+                <button class="music-btn" id="prevBtn">⏮️</button>
+                <button class="music-btn play-pause-btn" id="playBtn">▶️ Play</button>
+                <button class="music-btn" id="nextBtn">⏭️</button>
+            </div>
+            <div class="progress-bar" id="progressBar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p class="music-dedication">"No matter how much we tease each other, you will always be my favourite sister. ❤️"</p>
+        </div>
+        <button class="next-btn" id="nextFromMusic">🎉 Tap To End 🎉</button>
+        <button id="backToMoodBtn" class="back-btn">
+          ← Change Mood
+    </button>
+    </section>
+
+    <!-- SCENE 9 - FINAL WISH -->
+    <section id="scene9" class="scene">
+        <div class="fireworks-container" id="fireworksContainer"></div>
+        <div class="final-content">
+            <div class="final-message-card">
+                <p class="final-blessing">Keep chasing every dream, Tanu.</p>
+                <p class="final-blessing">May all your dreams come true.</p>
+                <p class="final-blessing">Stay happy.</p>
+                <p class="final-blessing">Stay blessed.</p>
+                <p class="final-blessing final-highlight">And thank you for being the best sister I could ask for ❤️</p>
+            </div>
+            <h1 class="final-title">🎉 Happy Birthday Tanu 🎉</h1>
+            <p class="final-subtitle">"Your biggest cheerleader, today and always."</p>
+            <button class="next-btn replay-btn" id="replayBtn">🔄 Replay Journey</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
